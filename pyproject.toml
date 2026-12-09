@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plate-reader"
+version = "1.0.0"
+description = "License plate character recognition: projection-based segmentation + Logistic Regression / Keras MLP."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Arya Azizi" }]
+dependencies = [
+    "opencv-python>=4.8",
+    "numpy>=1.23",
+    "scikit-learn>=1.3",
+    "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+mlp = ["tensorflow>=2.16"]
+dev = ["pytest>=7", "tensorflow>=2.16"]
+
+[project.scripts]
+plate-train = "plate_reader.train:main"
+plate-read = "plate_reader.read:main"
+plate-demo = "plate_reader.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

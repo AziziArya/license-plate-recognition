@@ -1,0 +1,8 @@
+Copyright (c) 2026 Arya Azizi. All rights reserved.
+
+This source code is published for viewing and evaluation only. No permission is
+granted to copy, modify, distribute, sublicense or use it commercially without the
+prior written permission of the copyright holder.
+
+Third-party components (OpenCV and TensorFlow/Keras under Apache-2.0, scikit-learn
+under BSD-3-Clause, NumPy under BSD-3-Clause) remain under their own licenses.

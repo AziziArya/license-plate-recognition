@@ -1,0 +1,6 @@
+opencv-python>=4.8
+numpy>=1.23
+scikit-learn>=1.3
+joblib>=1.3
+# only needed for the Keras MLP model (--model mlp)
+tensorflow>=2.16
