@@ -1,13 +1,31 @@
-# License Plate Recognition System
+<div align="center">
 
-Reads the digits of a **cropped Iranian license-plate image** with classical computer vision:
-characters are cut out by **column-projection segmentation** (OpenCV) and classified by
-**Logistic Regression** (scikit-learn) or a small **Keras MLP**.
+# 🚘 License Plate Recognition (Iranian plates)
+
+**Read the digits of a cropped Iranian license plate** with classical computer vision: OpenCV column-projection
+segmentation, then Logistic Regression or a small Keras MLP. Runs a synthetic demo without any dataset.
+
+[![tests](https://github.com/AziziArya/license-plate-recognition/actions/workflows/tests.yml/badge.svg)](https://github.com/AziziArya/license-plate-recognition/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white)
+
+<img src="docs/social-preview.png" alt="License Plate Recognition (Iranian plates) — overview" width="760">
+
+</div>
+
+## ✨ At a glance
+
+| | |
+|---|---|
+| **Accuracy** | Keras MLP **95.5 %**, Logistic Regression 91.5 % on 621 held-out digit images |
+| **Data** | 3,101 images of Persian plate digits ۱–۹ |
+| **Try it** | `python -m plate_reader.demo` — synthetic end-to-end demo, no dataset needed |
+| **Quality** | 20 unit tests |
 
 > 🇮🇷 خلاصه‌ی فارسی در [انتهای همین فایل](#فارسی) آمده است.
-
-![Synthetic demo output](docs/demo_synthetic.png)
-*Synthetic demo (`python -m plate_reader.demo`) — runs without any dataset.*
 
 ## Results
 
@@ -141,14 +159,20 @@ docs/            results.md, testing.md, demo image
 - The training dataset (provided by a course instructor) and the sample plate images are not
   included because their license is unknown; no trained model is committed either.
 
+## 👤 Author
+
+**Arya Azizi** — AI & ML engineer · [aryahub.ir](https://aryahub.ir) · [GitHub](https://github.com/AziziArya)
+
+If this project is useful to you, a ⭐ helps others find it.
+
 ## License
 
-See [LICENSE](LICENSE). OpenCV, TensorFlow/Keras (Apache-2.0), scikit-learn and NumPy
-(BSD-3-Clause) keep their own licenses.
+Code: [MIT](LICENSE) © Arya Azizi. OpenCV, TensorFlow/Keras (Apache-2.0), scikit-learn and NumPy (BSD-3-Clause) keep their own licenses.
 
 ---
 
 <a id="فارسی"></a>
+
 ## فارسی
 
 **سیستم تشخیص و خواندن پلاک خودرو.** این پروژه تصویر برش‌خورده‌ی پلاک را می‌گیرد، با
